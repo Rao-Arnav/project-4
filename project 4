@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Media Adventure Webpage</title>
+</head>
+
+<body>
+
+    <h1>🎬 My Media Adventure Webpage</h1>
+
+    <p>
+        Welcome to my Media Adventure Webpage. This project demonstrates
+        the use of images, audio, video, and iframes in HTML. These
+        multimedia elements make websites more attractive and interactive.
+    </p>
+
+    <hr>
+
+    <h2>📸 Sports Gallery</h2>
+
+    <p>Here are some sports that I enjoy.</p>
+
+    <img src="ronaldo.jpg" alt="Football Match" width="250">
+
+    <img src="galen maxwell.jpg" alt="Cricket Match" width="250">
+
+    <img src="michael b jordan.jpg" alt="Basketball Match" width="250">
+
+    <hr>
+
+    <h2>💻 Coding Gallery</h2>
+
+    <p>Coding helps us create websites, games, and software.</p>
+
+    <img src="html5.jpg.jpg" alt="HTML Coding" width="250">
+
+    <img src="python.jpg" alt="Python Programming" width="250">
+
+    <img src="roboticschit.jpg" alt="Robotics Laboratory" width="250">
+
+    <hr>
+
+    <h2>📚 School Life Gallery</h2>
+
+    <p>Some important places in my dream school.</p>
+
+    <img src="liberary.jpg" alt="School Library" width="200">
+
+    <img src="science1234.jpg" alt="Science Laboratory" width="250">
+
+    <img src="classroom1234.jpg" alt="Smart Classroom" width="250">
+
+    <hr>
+
+    <h2>🎵 Music Collection</h2>
+
+    <p>Enjoy some background music.</p>
+
+    <h3> Funk Music </h3>
+
+    <audio controls loop>
+        <source src="funk.mp4" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <br><br>
+
+    <h3>Relaxing Music</h3>
+
+    <audio controls loop>
+        <source src="relaxingmusic.mp4" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <br><br>
+
+    <h3>Gaming Music</h3>
+
+    <audio controls loop>
+        <source src="minecraftmusic.mp3.mp4" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <hr>
+
+    <h2>🎥 Video Collection</h2>
+
+    <p>Videos make websites more engaging and informative.</p>
+
+    <h3>Aquatic Animal Video</h3>
+
+    <video width="400" controls loop poster="ocean.jpg">
+
+        <source src="ocean.mp4" type="video/mp4">
+
+        Your browser does not support video.
+    </video>
+
+    <br><br>
+
+    <h3>Sports Video</h3>
+
+    <video width="400" controls loop poster="sportsposter.jpg">
+
+        <source src="ronaldo.mp4" type="video/mp4">
+
+        Your browser does not support video.
+    </video>
+
+    <br><br>
+
+    <h3>Coding Video</h3>
+
+    <video width="400" controls loop poster="codingposter.webp">
+
+        <source src="coding.MP4.mp4" type="video/mp4">
+
+        Your browser does not support video.
+    </video>
+
+    <hr>
+
+    <h2>🎮 Scratch Projects</h2>
+
+    <p>
+        Scratch is a visual programming language that helps students learn
+        coding in a fun and interactive way.
+    </p>
+
+    <iframe src="https://scratch.mit.edu/projects/embed/10128407/" width="485" height="402" allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+    <iframe src="https://scratch.mit.edu/projects/embed/60917032/" width="485" height="402" allowfullscreen>
+    </iframe>
+
+    <hr>
+
+    <h2>⭐ My Favourite Media</h2>
+
+    <p>
+        My favourite image is the coding gallery because I enjoy learning
+        programming and creating projects.
+    </p>
+
+    <p>
+        My favourite video is the aquatic animal video because it shows
+        beautiful underwater life.
+    </p>
+
+    <p>
+        My favourite Scratch project is the interactive game because it
+        combines creativity and coding skills.
+    </p>
+
+    <hr>
+
+    <h2>📝 Reflection</h2>
+
+    <p>
+        <p>
+            Through this project, I learned how to use the HTML image, audio,
+            video, and iframe tags.
+        </p>
+    </p>
+
+    <p>
+        These multimedia elements help create attractive webpages that
+        provide information in a more engaging way.
+    </p>
+
+    <p>
+        I enjoyed creating this webpage because it allowed me to combine
+        images, music, videos, and games into a single project.
+    </p>
+
+    <hr>
+
+    <h2>🎉 Thank You for Visiting My Media Adventure Webpage!</h2>
+
+</body>
+
+</html>
